@@ -1,5 +1,12 @@
 export const certificates = [
     {
+        title: "Getting Started with Deep Learning",
+        issuer: "Nvidia",
+        date: "February 2026",
+        link: "https://learn.nvidia.com/certificates?id=xcJjD_w2T3y6utgHAxy-OQ",
+        description: "An online non-credit course authorized by Nvidia."
+    },
+    {
         title: "Supervised Machine Learning: Regression and Classification",
         issuer: "DeepLearning.AI & Stanford University via Coursera",
         date: "February 2024",
